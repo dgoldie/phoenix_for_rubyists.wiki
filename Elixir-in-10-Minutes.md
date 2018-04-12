@@ -1,4 +1,6 @@
-## [Elixir Workshop](https://github.com/dgoldie/elixir_workshop)
+## Elixir Workshop
+
+`git clone git@github.com:dgoldie/elixir_workshop.git`
 
 ### Basics
 
