@@ -14,6 +14,4 @@ _NOTE: Add your first name to the url._
 * [Repo](https://github.com/dgoldie/phoenix_chat)
 * [Based on blog post](http://work.stevegrossi.com/2016/07/11/building-a-chat-app-with-elixir-and-phoenix-presence/)
 
-## Disruptive Ideas
-* [Channel Experiments](https://github.com/dgoldie/play_channel)
 
