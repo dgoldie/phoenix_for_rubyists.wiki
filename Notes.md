@@ -1,14 +1,19 @@
 Welcome to the phoenix_for_rubyists wiki!
 
 This is just a place for links.
-## DEMOS
+## Basic Web Application (rails demo)
+* [Repo](https://github.com/dgoldie/blog)
+* [Repo](https://github.com/dgoldie/blog_api)
 
-* [Phoenix Chat with Presence](https://safe-harbor-83268.herokuapp.com/?user=) 
+## Realtime Demo
+Phoenix Chat with Presence
+* [Live demo](https://safe-harbor-83268.herokuapp.com/?user=) 
 
 _NOTE: Add your first name to the url._
 
-## REPOS
-* [Phoenix Chat](https://github.com/dgoldie/phoenix_chat)
-* other
+* [Repo](https://github.com/dgoldie/phoenix_chat)
+* [Based on blog post](http://work.stevegrossi.com/2016/07/11/building-a-chat-app-with-elixir-and-phoenix-presence/)
+
+## Disruptive Ideas
 * [Channel Experiments](https://github.com/dgoldie/play_channel)
 
