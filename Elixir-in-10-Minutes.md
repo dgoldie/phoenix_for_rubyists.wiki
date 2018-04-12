@@ -1,6 +1,8 @@
 ## Elixir Workshop
-
-`git clone git@github.com:dgoldie/elixir_workshop.git`
+Clone the workshop
+```
+git clone git@github.com:dgoldie/elixir_workshop.git
+```
 
 ### Basics
 
