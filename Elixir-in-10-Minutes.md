@@ -14,6 +14,6 @@ Open presentations/otp/index.html
 
 
 
-Ok, maybe that's longer than 10 minutes
+***
 
-Note: There are two classes 
+_Ok, maybe that's longer than 10 minutes_ 
