@@ -2,8 +2,8 @@ Welcome to the phoenix_for_rubyists wiki!
 
 This is just a place for links.
 ## Basic Web Application (rails demo)
-* [Repo](https://github.com/dgoldie/blog)
-* [Repo](https://github.com/dgoldie/blog_api)
+* [Blog Repo](https://github.com/dgoldie/blog)
+* [Blog Api Repo](https://github.com/dgoldie/blog_api)
 
 ## Realtime Demo
 Phoenix Chat with Presence
